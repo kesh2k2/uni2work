@@ -18,7 +18,7 @@ const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
 const firebaseConfig = typeof __firebase_config !== 'undefined'
     ? JSON.parse(__firebase_config)
     : {
-        apiKey: "AIzaSyCxSZvBinG4jT6N9QLSPt6ARk_UEosbASw",
+        apiKey: "",
         authDomain: "unitowork-58b29.firebaseapp.com",
         projectId: "unitowork-58b29",
         storageBucket: "unitowork-58b29.firebasestorage.app",
